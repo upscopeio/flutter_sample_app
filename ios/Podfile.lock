@@ -1,0 +1,29 @@
+PODS:
+  - Flutter (1.0.0)
+  - upscope_flutter (1.0.0):
+    - Flutter
+    - UpscopeIO (= 2025.7.1)
+  - UpscopeIO (2025.7.1)
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - upscope_flutter (from `.symlinks/plugins/upscope_flutter/ios`)
+
+SPEC REPOS:
+  trunk:
+    - UpscopeIO
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  upscope_flutter:
+    :path: ".symlinks/plugins/upscope_flutter/ios"
+
+SPEC CHECKSUMS:
+  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
+  upscope_flutter: 9e0b093c351109cea11202ce75b2cfe1fc5589b7
+  UpscopeIO: feb2e1ce72be54a772545789a61ccf7afaaaecf6
+
+PODFILE CHECKSUM: 1857a7cdb7dfafe45f2b0e9a9af44644190f7506
+
+COCOAPODS: 1.16.2
